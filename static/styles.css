@@ -105,7 +105,9 @@ h2 { font-size: clamp(1.35rem, 2.5vw, 2rem); line-height: 1.16; }
 .button { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: .6rem; padding: .72rem 1rem; border: 1px solid transparent; border-radius: 3px; background: var(--brand); color: var(--on-accent); font-weight: 700; cursor: pointer; transition: filter .15s ease; }
 .button:hover { filter: brightness(1.08); }
 .button.secondary { color: var(--ink); background: var(--surface); border-color: var(--control); }
-.button.project-button { background: var(--project); }
+/* Survey and exit-ticket pages are not inside .project-page: without a fallback the button had no background (white on cream). */
+.button.project-button { background: var(--project, var(--brand)); }
+.innova-theme { --project: var(--plum); --soft: var(--plum-soft); }
 .button.small { min-height: 38px; padding: .55rem .8rem; font-size: .82rem; }
 .section-head { margin: 2.3rem 0 1rem; display: flex; justify-content: space-between; align-items: end; gap: 1rem; }
 .section-head h2 { margin: 0; }
